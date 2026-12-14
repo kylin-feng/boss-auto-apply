@@ -1,0 +1,13 @@
+# 生成的注入脚本
+dist/
+
+# 个人投递数据（不要上传）
+data/applied.jsonl
+data/batches/
+config.json
+
+# 运行时
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/

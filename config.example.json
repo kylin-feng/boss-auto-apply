@@ -1,0 +1,25 @@
+{
+  "city": "101210100",
+  "cap_per_batch": 20,
+  "interval_ms": [3500, 5500],
+  "salary_min_k": 15,
+  "require_keyword": ["产品"],
+  "exclude_keywords": ["实习", "兼职", "顾问", "销售", "客户代表", "管培", "校招"],
+  "company_whitelist": [],
+  "company_blacklist": [],
+  "keywords": [
+    "AI产品经理",
+    "Agent 产品经理",
+    "AIGC 产品经理",
+    "大模型 产品经理",
+    "AI平台 产品经理",
+    "智能体 产品经理",
+    "AI应用 产品经理",
+    "多模态 产品经理",
+    "智能客服 产品经理",
+    "AI解决方案 产品经理"
+  ],
+  "experience": [104, 105, 106],
+  "applied_file": "data/applied.jsonl",
+  "batch_dir": "data/batches"
+}
